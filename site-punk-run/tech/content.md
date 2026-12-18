@@ -1,5 +1,26 @@
 ## Change Log
 
+### 0.15 [ 2026-07-08 - 2026-12-18 ] Odin/Raylib Rewrite
+* Complete rewrite using Odin and Raylib
+* Started app implemented in Odin with raylib "backend"
+* Generate asset binary file and reference data
+* Show game title screen
+* Run in browser
+* Options for assets to be embedded or loaded from binary file
+* Memory allocation
+* Sprite tables
+* Random number generator
+* Build option for embedded assets or from binary file
+* Compile time asserts for constants
+* Game units
+* Move camera with input
+* Animate sky from scene coordinates
+* Unit tests
+* Animate background parralax
+* Draw tiles and object
+* Animate spites
+
+
 ### v0.14 [ 2026-06-17 - 2026-07-08 ]: Asset app tool
 * Made a new app for converting raw assets to a binaray file
 * Accidentally delete hard drive and reinstall everything

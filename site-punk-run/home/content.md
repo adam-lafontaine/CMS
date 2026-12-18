@@ -15,22 +15,7 @@
             <td>Run / Stop</td>
             <td>A</td>
             <td>A / Enter</td>
-        </tr>
-        <tr>
-            <td>Jump</td>
-            <td>Y</td>
-            <td>Y / Space</td>
-        </tr>
-        <tr>
-            <td>Bat Sprite</td>
-            <td>X</td>
-            <td>X</td>
-        </tr>
-        <tr>
-            <td>Cycle Theme</td>
-            <td>B</td>
-            <td>B</td>
-        </tr>
+        </tr>        
     </tbody>
 </table>
 

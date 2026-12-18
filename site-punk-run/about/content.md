@@ -10,16 +10,16 @@ The game is named after the animation spritesheet for the main character (Punk_r
 There is no artistic talent on the team.  Only programming talent.  And 'free' is within budget.
 
 ### What is the game about?
-So far just running, jumping and spawing random sprites on screen.  The rule is that only art from the above asset packs can be used.  Anything else is on the table.  Adding some incremental roguelite elements is a possibility.  Currently the project is in the prototype phase.  Game elements will be added and tested as the technology is created.
+So far just running and spawning random sprites on screen.  The rule is that only art from the above asset packs can be used.  Anything else is on the table.  Adding some incremental roguelite elements is a possibility.  Currently the project is in the prototype phase.  Game elements will be added and tested as the technology is created.
 
 ### What game engine?
-There is no game engine talent on the team.  Only programming talent.  Development is done using old fashioned C++ with SDL3.  Flexibility is the priority for this project.
+There is no game engine talent on the team.  Only programming talent.  The game was first developed using C++ with SDL3.  As of July 2026, the game is written in Odin with Raylib.
 
 ### What gaming platforms?
-Basically any.  The code 'targets' [SDL3](https://wiki.libsdl.org/SDL3/FrontPage).  SDL supports several platforms.  Currently there are [prototypes](https://almostalwaysadam.itch.io/punk-run) available for Windows, Linux, and most web browsers.
+Basically any.  Theoretically, the code can 'targets' anything that Raylib supports.  Currently there are [prototypes](https://almostalwaysadam.itch.io/punk-run) available for Windows, Linux, and most web browsers.
 
 ### Does the game contain AI generated content?
-No.  I don't want to delete my account.
+No.  I do not want to delete my account.
 
 ### What's next?
 TBD.  Something new is added with each update.  As the project matures, this site will evolve with and include a section for planned features and thier progress.
