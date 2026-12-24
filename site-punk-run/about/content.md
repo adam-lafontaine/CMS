@@ -16,7 +16,7 @@ So far just running and spawning random sprites on screen.  The rule is that onl
 There is no game engine talent on the team.  Only programming talent.  The game was first developed using C++ with SDL3.  As of July 2026, the game is written in Odin with Raylib.
 
 ### What gaming platforms?
-Basically any.  Theoretically, the code can 'targets' anything that Raylib supports.  Currently there are [prototypes](https://almostalwaysadam.itch.io/punk-run) available for Windows, Linux, and most web browsers.
+Basically any.  Theoretically, the code can 'target' anything that Raylib supports.  Currently there are [prototypes](https://almostalwaysadam.itch.io/punk-run) available for Windows, Linux, and most web browsers.
 
 ### Does the game contain AI generated content?
 No.  I do not want to delete my account.
