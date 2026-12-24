@@ -15,7 +15,22 @@
             <td>Run / Stop</td>
             <td>A</td>
             <td>A / Enter</td>
-        </tr>        
+        </tr>
+        <tr>
+            <td>Roll</td>
+            <td>B</td>
+            <td>B</td>
+        </tr>
+        <tr>
+            <td>Change Sprite</td>
+            <td>X</td>
+            <td>X</td>
+        </tr>
+        <tr>
+            <td>Jump</td>
+            <td>Y</td>
+            <td>Y</td>
+        </tr>
     </tbody>
 </table>
 

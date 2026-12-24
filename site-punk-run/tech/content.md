@@ -1,5 +1,13 @@
 ## Change Log
 
+### 0.16 [ 2026-12-21 - 2026-12-24 ] Animation system
+* Sky animation
+* Camera moves back to player
+* Jump animation
+* Roll animation
+* Switch between player sprites
+
+
 ### 0.15 [ 2026-07-08 - 2026-12-18 ] Odin/Raylib Rewrite
 * Complete rewrite using Odin and Raylib
 * Started app implemented in Odin with raylib "backend"

@@ -22,4 +22,6 @@ Basically any.  Theoretically, the code can 'targets' anything that Raylib suppo
 No.  I do not want to delete my account.
 
 ### What's next?
-TBD.  Something new is added with each update.  As the project matures, this site will evolve with and include a section for planned features and thier progress.
+It's looking like the game will be an incremental bullet hell/heaven.  This will be challenging if the game remains as an infinite runner as well.
+
+As the project matures, this site will include a section for planned features and thier progress.
